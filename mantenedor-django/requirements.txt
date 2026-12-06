@@ -1,0 +1,16 @@
+# Versiones probadas el 2026-12-01 con Python 3.12/3.13 y MySQL 8.0.46
+Django>=5.2,<6.0
+djangorestframework>=3.15,<4.0
+djangorestframework-simplejwt>=5.3,<6.0
+# Conector a MySQL escrito solo en Python: se instala igual en Windows, macOS y Linux.
+# [rsa] agrega "cryptography", necesaria para el método de clave por defecto de MySQL 8.
+PyMySQL[rsa]>=1.1
+python-dotenv>=1.0
+# Pruebas
+pytest>=8.0
+pytest-django>=4.8
+
+# Opcional: mysqlclient es el conector recomendado por Django y es más rápido,
+# pero necesita compilarse (en macOS: brew install mysql pkg-config). Si está
+# instalado, el proyecto lo usa automáticamente en vez de PyMySQL.
+# mysqlclient>=2.2

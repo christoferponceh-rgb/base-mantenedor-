@@ -1,0 +1,27 @@
+{% load static %}<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mantenedor de Calificaciones Tributarias</title>
+  <link rel="stylesheet" href="{% static 'frontend/estilos.css' %}">
+</head>
+<body>
+  <header class="barra">
+    <div class="marca">Mantenedor de Calificaciones Tributarias</div>
+    <nav id="menu" class="menu oculto"></nav>
+    <div id="sesion" class="sesion oculto">
+      <span id="sesion-usuario"></span>
+      <button id="btn-salir" class="btn btn-sec">Salir</button>
+    </div>
+  </header>
+
+  <div id="aviso" class="aviso oculto" role="alert"></div>
+
+  <main id="contenido" class="contenido">
+    <p>Cargando…</p>
+  </main>
+
+  <script src="{% static 'frontend/app.js' %}"></script>
+</body>
+</html>
